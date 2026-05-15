@@ -1,0 +1,22 @@
+{
+  "name": "vite-starter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "@use-gesture/vanilla": "^10.3.1",
+    "gsap": "^3.15.0",
+    "lodash-es": "^4.18.1",
+    "postprocessing": "^6.39.1",
+    "stats.js": "^0.17.0",
+    "three": "^0.184.0"
+  }
+}
